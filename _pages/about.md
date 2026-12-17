@@ -30,3 +30,5 @@ latest_posts:
 I am a Ph.D. student in Electrical and Computer Engineering at Duke University, advised by Prof. Yiran Chen and Prof. Hai “Helen” Li. in the CEI Lab. My research interests center on Multi-Agent Systems, AI Alignment, LLM Post-Training, Agentic AI, and Interpretability.
 
 Previously, I received my M.S. and B.E. from Tsinghua University and Sun Yat-sen University, respectively.
+
+My recent work on contextual privacy is collected on the [privacy research page]({{ '/privacy/' | relative_url }}).
