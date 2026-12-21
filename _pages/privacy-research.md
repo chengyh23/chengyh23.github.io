@@ -3,8 +3,7 @@ layout: page
 title: privacy research
 permalink: /privacy/
 description: Contextual privacy in LLM agents and vision-language models.
-nav: true
-nav_order: 3
+nav: false
 ---
 
 My work on contextual privacy studies how AI systems can decide what to share and what to withhold, depending on the context they operate in. Two papers are listed below.

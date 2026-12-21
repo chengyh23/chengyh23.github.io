@@ -31,4 +31,30 @@ I am a Ph.D. student in Electrical and Computer Engineering at Duke University, 
 
 Previously, I received my M.S. and B.E. from Tsinghua University and Sun Yat-sen University, respectively.
 
-My recent work on contextual privacy is collected on the [privacy research page]({{ '/privacy/' | relative_url }}).
+<div class="research-interests">
+  <h2>Research interests</h2>
+
+  <div class="ri-row">
+    <h3>Trustworthy AI Agents</h3>
+    <div class="ri-body">
+      <p>I study how language models and vision-language models decide what to share and what to withhold, depending on context. This includes training LLM agents to internalize contextual privacy norms, and steering VLMs to disclose location at an appropriate level.</p>
+      <p class="ri-links"><a href="https://arxiv.org/abs/2602.13840">PrivAct</a> <a href="https://arxiv.org/abs/2610.27323">Steering VLMs</a></p>
+    </div>
+  </div>
+
+  <div class="ri-row">
+    <h3>Looped Language Models</h3>
+    <div class="ri-body">
+      <p>I study looped language models, which scale inference-time reasoning by reusing a shared core without adding parameters. My work looks at how to serve them efficiently, including phase-dependent loop budgets for prefilling and decoding.</p>
+      <p class="ri-links"><span>LoopSCD</span> <a href="https://arxiv.org/abs/2611.07211">Not All Loops Cost the Same</a></p>
+    </div>
+  </div>
+
+  <div class="ri-row">
+    <h3>Misc</h3>
+    <div class="ri-body">
+      <p>I also work on AI agents for embedded and IoT systems development.</p>
+      <p class="ri-links"><a href="https://dl.acm.org/doi/full/10.1145/3786335.3813205">Skilled AI Agents</a></p>
+    </div>
+  </div>
+</div>

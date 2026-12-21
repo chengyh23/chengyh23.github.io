@@ -56,3 +56,44 @@ body.sticky-bottom-footer {
 *****************************************************************************/
 
 // TODO: redefine projects layout.
+
+// About page: research interests section
+.research-interests {
+  margin-top: 2rem;
+
+  h2 {
+    margin-bottom: 1rem;
+  }
+
+  .ri-row {
+    display: flex;
+    gap: 2rem;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--global-divider-color);
+
+    h3 {
+      flex: 0 0 30%;
+      margin: 0;
+      font-size: 1.25rem;
+    }
+
+    .ri-body {
+      flex: 1;
+
+      p {
+        margin-bottom: 0.75rem;
+      }
+
+      .ri-links a {
+        margin-right: 1rem;
+      }
+    }
+  }
+
+  @media (max-width: 576px) {
+    .ri-row {
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+  }
+}
