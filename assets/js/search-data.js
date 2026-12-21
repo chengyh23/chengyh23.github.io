@@ -9,14 +9,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-privacy-research",
-          title: "privacy research",
-          description: "Contextual privacy in LLM agents and vision-language models.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/privacy/";
-          },
-        },{id: "post-a-post-with-plotly-js",
+  },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
         
