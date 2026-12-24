@@ -66,19 +66,19 @@ body.sticky-bottom-footer {
   }
 
   .ri-row {
-    display: flex;
+    display: grid;
+    grid-template-columns: 14rem minmax(0, 1fr);
     gap: 2rem;
     padding: 1.25rem 0;
     border-top: 1px solid var(--global-divider-color);
 
     h3 {
-      flex: 0 0 30%;
       margin: 0;
       font-size: 1.25rem;
     }
 
     .ri-body {
-      flex: 1;
+      min-width: 0;
 
       p {
         margin-bottom: 0.75rem;
@@ -92,7 +92,7 @@ body.sticky-bottom-footer {
 
   @media (max-width: 576px) {
     .ri-row {
-      flex-direction: column;
+      grid-template-columns: 1fr;
       gap: 0.5rem;
     }
   }
