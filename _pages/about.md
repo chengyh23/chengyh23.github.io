@@ -45,8 +45,8 @@ Previously, I received my M.S. and B.E. from Tsinghua University and Sun Yat-sen
   <div class="ri-row">
     <h3>Looped Language Models</h3>
     <div class="ri-body">
-      <p>I study looped language models, which scale inference-time reasoning by reusing a shared core without adding parameters. My work looks at how to serve them efficiently, including phase-dependent loop budgets for prefilling and decoding.</p>
-      <p class="ri-links"><span>LoopSCD</span> <a href="https://arxiv.org/abs/2611.07211">LoopDuet</a></p>
+      <p>I study looped language models, which scale inference-time reasoning by reusing a shared core without adding parameters. My work looks at how to serve them efficiently, including phase-dependent loop budgets for prefilling and decoding, and fast long-context decoding that reads the cached context once across loops.</p>
+      <p class="ri-links"><span>LoopSCD</span> <a href="https://arxiv.org/abs/2611.07211">LoopDuet</a> <a href="https://arxiv.org/abs/2612.46794">ROLM</a></p>
     </div>
   </div>
 
